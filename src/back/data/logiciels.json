@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "JetBrains Toolbox",
+    "description": "Suite d'outils de développement professionnel.",
+    "url": "https://www.jetbrains.com/fr-fr/lp/toolbox/"
+  },
+  {
+    "id": 2,
+    "name": "Visual Studio Code",
+    "description": "Editeur de code extensible.",
+    "url": "https://code.visualstudio.com/download"
+  },
+  {
+    "id": 3,
+    "name": "QT Creator",
+    "description": "Logiciel utilisé pour coder en C++.",
+    "url": "https://www.qt.io/download-dev"
+  },
+  {
+    "id": 4,
+    "name": "MySQL",
+    "description": "Système de gestion de base de données.",
+    "url": "https://www.mysql.com/downloads/"
+  },
+  {
+    "id": 5,
+    "name": "Jupyter",
+    "description": "Outil dédié à la programmation en Python.",
+    "url": "https://jupyter.org/install"
+  },
+  {
+    "id": 6,
+    "name": "Spyder",
+    "description": "Environnement de développement en Python.",
+    "url": "https://www.spyder-ide.org/download/"
+  },
+  {
+    "id": 7,
+    "name": "Packet Tracer",
+    "description": "Simulateur de matériel réseau Cisco.",
+    "url": "https://www.netacad.com/fr/resources/lab-downloads?courseLang=fr-FR"
+  },
+  {
+    "id": 8,
+    "name": "StarUML",
+    "description": "Outil de génie logiciel dédié à la modélisation UML.",
+    "url": "https://staruml.io/"
+  },
+  {
+    "id": 9,
+    "name": "Eclipse",
+    "description": "IDE open source utilisé pour coder en Java.",
+    "url": "https://www.eclipse.org/downloads/"
+  },
+  {
+    "id": 10,
+    "name": "Looping",
+    "description": "Logiciel pour visulaiser les MCD.",
+    "url": "https://www.looping-mcd.fr/"
+  },
+  {
+    "id": 11,
+    "name": "MARS",
+    "description": "Emulateur pour coder en Assembleur.",
+    "url": "https://dpetersanderson.github.io/download.html"
+  },
+  {
+    "id": 12,
+    "name": "Cursor",
+    "description": "IDE assisté par IA.",
+    "url": "https://www.cursor.com/"
+  }
+]
