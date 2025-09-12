@@ -1,6 +1,11 @@
 import { ExternalLink} from "lucide-react";
 import { DiGithubBadge } from "react-icons/di";
 
+
+/**
+ * 
+ * @returns Le composant Footer avec des informations sur le projet et les développeurs.
+ */
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 

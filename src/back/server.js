@@ -11,6 +11,7 @@ const logiciels = JSON.parse(fs.readFileSync("src/back/data/logiciels.json", "ut
 
 const PORT = 5000;
 
+// Pour les cours des professeur
 app.get("/api/cours", (req, res) => {
   res.json(cours);
 });
@@ -24,6 +25,8 @@ app.get("/api/cours/:name", (req, res) => {
   }
 });
 
+
+// Pour les logiciels utiles
 app.get("/api/logiciels", (req, res) => {
   res.json(logiciels);
 });
@@ -38,7 +41,7 @@ app.get("/api/logiciels/:name", (req, res) => {
 });
 
 
-
+// Pour les liens utiles
 app.get("/api/liens", (req, res) => {
   res.json(liens);
 });

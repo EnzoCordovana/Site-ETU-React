@@ -1,6 +1,11 @@
 import { useState, useEffect } from "react";
 import Logiciel from "../components/Logiciel";
 
+
+/**
+ * 
+ * @returns La page LogicielPage qui affiche la liste des logiciels utiles en récupérant les données depuis une API.
+ */
 export default function LogicielPage(){
     const [logiciels, setLogiciels] = useState([]);
 

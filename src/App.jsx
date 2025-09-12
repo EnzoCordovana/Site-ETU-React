@@ -8,6 +8,10 @@ import CoursPage from './pages/CoursPage';
 import LiensPage from './pages/LiensPage';
 import LogicielPage from './pages/LogicielPage';
 
+/**
+ * 
+ * @returns Le composant principal de l'application qui gère la navigation entre les différentes pages.
+ */
 function App() {
   return (
     <Router>

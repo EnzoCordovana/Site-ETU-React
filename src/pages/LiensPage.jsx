@@ -1,6 +1,10 @@
 import Lien from "../components/Lien";
 import { useState, useEffect } from "react";
 
+/**
+ * 
+ * @returns La page LiensPage qui affiche la liste des liens utiles en récupérant les données depuis une API.
+ */
 export default function LiensPage(){
   const [liens, setLiens] = useState([]);
 

@@ -1,3 +1,11 @@
+
+/**
+ * 
+ * @param {string} props.name - Nom du lien
+ * @param {string} props.description - Description du lien
+ * @param {string} props.url - URL du lien
+ * @returns Un composant Lien affichant les informations d'un site utile au département Informatique.
+ */
 export default function Lien(props){
     return (
         <div className="border border-gray-300 rounded-lg p-4 mb-4 bg-white shadow hover:shadow-lg transition-shadow">

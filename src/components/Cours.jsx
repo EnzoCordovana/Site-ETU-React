@@ -1,3 +1,11 @@
+/**
+  * Composant React pour afficher les informations d'un cours.
+ * @param {string} name - Nom du professeur
+ * @param {string[]} cours - Tableau contenant les thématiques des cours
+ * @param {string} lien - Lien vers la page des cours du professeur
+ * @returns Un composant Cours affichant les informations du cours d'un professeur.
+ */
+
 export default function Cours({ name, cours, lien }) {
   return (
     <div className="mb-8 p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">

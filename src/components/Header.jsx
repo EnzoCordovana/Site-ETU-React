@@ -2,6 +2,11 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 import { ChevronDown, Menu, X, ExternalLink } from "lucide-react";
 
+
+/**
+ * 
+ * @returns Le composant Header avec une navigation responsive et des liens externes.
+ */
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);

@@ -1,3 +1,10 @@
+/**
+ * 
+ * @param {string} props.name - Nom du logiciel
+ * @param {string} props.info - Description du logiciel
+ * @param {string} props.url - URL du logiciel
+ * @returns Un composant Logiciel affichant les informations d'un logiciel.
+ */
 export default function Logiciel(props) {
   return (
         <div className="border border-gray-300 rounded-lg p-4 mb-4 bg-white shadow hover:shadow-lg transition-shadow">

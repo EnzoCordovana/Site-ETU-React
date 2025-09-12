@@ -1,6 +1,10 @@
 import { useState, useEffect } from "react";
 import Cours from "../components/Cours";
 
+/**
+ * 
+ * @returns La page CoursPage qui affiche la liste des cours des professeurs en récupérant les données depuis une API.
+ */
 export default function CoursPage() {
   const [cours, setCours] = useState([]);
 

@@ -1,5 +1,9 @@
 import React from "react";
 
+/**
+ * 
+ * @returns La page MainPage qui affiche les données météo actuelles en utilisant l'API Open-Meteo.
+ */
 export default function MainPage() {
   const [weather, setWeather] = React.useState(null);
 
