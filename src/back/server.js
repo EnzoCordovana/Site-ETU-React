@@ -7,6 +7,8 @@ app.use(cors());
 
 const liens = JSON.parse(fs.readFileSync("src/back/data/liens.json", "utf8"));
 const cours = JSON.parse(fs.readFileSync("src/back/data/cours.json", "utf8"));
+const logiciels = JSON.parse(fs.readFileSync("src/back/data/logiciels.json", "utf8"));
+
 const PORT = 5000;
 
 app.get("/api/cours", (req, res) => {
@@ -18,7 +20,20 @@ app.get("/api/cours/:name", (req, res) => {
   if (unCours) {
     res.json(unCours);
   } else {
-    res.status(404).json({ error: "Lien non trouvé" });
+    res.status(404).json({ error: "Cours non trouvé" });
+  }
+});
+
+app.get("/api/logiciels", (req, res) => {
+  res.json(logiciels);
+});
+
+app.get("/api/logiciels/:name", (req, res) => {
+  const logiciel = logiciels.find(l => l.name.toLowerCase() === req.params.name.toLowerCase());
+  if (logiciel) {
+    res.json(logiciel);
+  } else {
+    res.status(404).json({ error: "Logiciel non trouvé" });
   }
 });
 

@@ -27,6 +27,7 @@ export default function Header() {
         { title: "AmeTice", path: "https://ametice.univ-amu.fr/", external: true },
         { title: "Outlook", path: "https://outlook.office.com/mail/", external: true },
         { title: "Bibliothèque", path: "https://bu.univ-amu.fr/fr", external: true },
+        {title: "Emploi du temps", path:"https://jbedt.omegagroup.fr/", external: true}
       ],
     },
   ];
