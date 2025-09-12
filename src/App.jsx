@@ -3,6 +3,7 @@ import './App.css';
 import Header from './components/Header';
 import MainPage from './pages/MainPage';
 import Footer from './components/Footer';
+import React from 'react';
 import CoursPage from './pages/CoursPage';
 import LiensPage from './pages/LiensPage';
 import LogicielPage from './pages/LogicielPage';
