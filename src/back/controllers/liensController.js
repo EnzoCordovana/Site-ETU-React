@@ -1,7 +1,7 @@
 import liensService from '../services/liensService.js';
 
 function list(req, res){
-    const liens = liens.findAll();
+    const liens = liensService.findAll();
     res.status(200).json(liens);
 }
 
@@ -48,4 +48,4 @@ function remove(req, res) {
   }
 }
 
-
+export default { list, read, create, update, remove };

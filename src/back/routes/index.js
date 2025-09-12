@@ -2,9 +2,9 @@ import express from 'express';
 import liensRoute from './liens.js';
 import profsRoute from './profs.js';
 import logicielsRoute from './logiciels.js';
-import * as lienController from '../controllers/lienController.js';
-import * as logicielController from '../controllers/logicielController.js';
-import * as profController from '../controllers/profController.js';
+import lienController from '../controllers/lienController.js';
+import logicielController from '../controllers/logicielController.js';
+import profController from '../controllers/profController.js';
 
 
 const router = express.Router();
