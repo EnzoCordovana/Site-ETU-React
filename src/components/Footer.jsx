@@ -1,16 +1,17 @@
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink} from "lucide-react";
+import { DiGithubBadge } from "react-icons/di";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const developers = [
     {
-      name: "Maxence",
-      github: "",
+      name: "Maxence TORCHIN",
+      github: "https://github.com/TORCHIN-Maxence-24020376",
     },
     {
-      name: "Cyril",
-      github: "",
+      name: "Cyril TAMINE",
+      github: "https://github.com/TAMINE-CYRIL",
     },
   ];
 
@@ -26,19 +27,20 @@ export default function Footer() {
               Participez à l’évolution du projet en proposant vos idées et vos pull requests sur GitHub.
             </p>
             <a
-              href="#"
+              href="https://github.com/TAMINE-CYRIL/Site-ETU-React"
               className="flex items-center gap-2 text-gray-100 hover:text-white transition-colors"
               aria-label="Accéder au dépôt GitHub"
             >
               <ExternalLink size={18} />
               Dépôt GitHub
+              <DiGithubBadge size={18} />
             </a>
           </div>
 
           <div>
             <h3 className="text-2xl font-bold mb-4">À propos</h3>
             <p className="text-gray-200 leading-relaxed">
-              Refonte moderne du Site ETU par Maxence & Cyril, réalisée avec ReactJS et TailwindCSS.
+              Refonte moderne du Site ETU originalement créé par Maxence, puis refait par Cyril, réalisée avec ReactJS, NodeJS et TailwindCSS.
             </p>
           </div>
 
@@ -58,7 +60,7 @@ export default function Footer() {
                     className="flex items-center gap-2 text-gray-200 hover:text-white"
                     aria-label={`Profil GitHub de ${dev.name}`}
                   >
-                    <Github size={18} />
+                    <DiGithubBadge size={18} />
                     GitHub
                   </a>
                 </div>
