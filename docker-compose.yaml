@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: 
+      context: .
+      dockerfile: ./backend/Dockerfile.backend
+    container_name: backend-ETU
+    ports:
+      - "5000:5000"
+    volumes:
+      - "./backend:/usr/apps/backend"
+
+  frontend:
+    build: 
+      context: .
+      dockerfile: ./frontend/Dockerfile.frontend
+    container_name: frontend-ETU
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/usr/apps/frontend
+    depends_on:
+      - backend

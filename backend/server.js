@@ -5,9 +5,9 @@ import cors from "cors";
 const app = express();
 app.use(cors());
 
-const liens = JSON.parse(fs.readFileSync("src/back/data/liens.json", "utf8"));
-const cours = JSON.parse(fs.readFileSync("src/back/data/cours.json", "utf8"));
-const logiciels = JSON.parse(fs.readFileSync("src/back/data/logiciels.json", "utf8"));
+const liens = JSON.parse(fs.readFileSync("data/liens.json", "utf8"));
+const cours = JSON.parse(fs.readFileSync("data/cours.json", "utf8"));
+const logiciels = JSON.parse(fs.readFileSync("data/logiciels.json", "utf8"));
 
 const PORT = 5000;
 

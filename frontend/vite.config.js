@@ -7,4 +7,9 @@ export default defineConfig({
   plugins: [react(),
     tailwindcss()
   ],
+  // https://vitejs.fr/config/server-options.html#server-hmr
+  server: {
+    host: "0.0.0.0",
+    port: 5173
+  }
 })
